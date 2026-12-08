@@ -1,0 +1,61 @@
+-- Zone//Cash 0.1.0 experimental
+-- Uses the native money callback and the engine's unlocalizer.
+local function ready(obj, amount)
+    if not obj or not db.actor or not db.actor:alive() then return false end
+    if obj:section() ~= "cash" then return false end
+    local owner = obj:parent()
+    if not owner or owner:id() ~= db.actor:id() then return false end
+    if db.actor:money() < amount then return false end
+    if type(item_money.used_wallet) ~= "boolean" then
+        return false
+    end
+    if item_money.used_wallet then return false end
+    local section = "zonecash_money_" .. amount
+    local values = IsItem("money", section)
+    if type(values) ~= "table" or tonumber(values[1]) ~= amount or values[2] then
+        return false
+    end
+    return true
+end
+
+local function menu(obj, amount)
+    if ready(obj, amount) then
+        return strformat(game.translate_string("st_item_money"), tostring(amount))
+    end
+end
+
+local function withdraw(obj, amount)
+    if not ready(obj, amount) then
+        printf("[ZoneCash] Withdrawal refused: %s", tostring(amount))
+        return
+    end
+    local actor = db.actor
+    local balance = actor:money()
+    local section = "zonecash_money_" .. amount
+    -- Same one-shot pickup exemption as the native wallet.
+    item_money.used_wallet = true
+    local ok, spawned = pcall(alife_create_item, section, actor)
+    if not ok or not spawned then
+        item_money.used_wallet = false
+        printf("[ZoneCash] Spawn failed or unconfirmed: %s. Check inventory before retrying.", tostring(spawned))
+        return
+    end
+    actor:give_money(-amount)
+    printf("[ZoneCash] Withdrawal %s: %s -> %s", tostring(amount), tostring(balance), tostring(actor:money()))
+    utils_obj.play_sound("interface\\items\\inv_items_money_paper")
+end
+
+function menu_10000(obj) return menu(obj, 10000) end
+function withdraw_10000(obj) withdraw(obj, 10000) end
+
+function menu_50000(obj) return menu(obj, 50000) end
+function withdraw_50000(obj) withdraw(obj, 50000) end
+
+function menu_100000(obj) return menu(obj, 100000) end
+function withdraw_100000(obj) withdraw(obj, 100000) end
+
+function menu_500000(obj) return menu(obj, 500000) end
+function withdraw_500000(obj) withdraw(obj, 500000) end
+
+function menu_1000000(obj) return menu(obj, 1000000) end
+function withdraw_1000000(obj) withdraw(obj, 1000000) end

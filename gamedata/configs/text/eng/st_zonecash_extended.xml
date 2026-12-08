@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='us-ascii'?>
+<string_table>
+    <string id="st_zonecash_10000_name">
+        <text>Small cash bundle (10,000 RU)</text>
+    </string>
+    <string id="st_zonecash_10000_short">
+        <text>RU10000</text>
+    </string>
+    <string id="st_zonecash_10000_descr">
+        <text>Physical cash worth exactly 10,000 RU. Store in a stash or recover to return the cash to your wallet.</text>
+    </string>
+    <string id="st_zonecash_50000_name">
+        <text>Medium cash bundle (50,000 RU)</text>
+    </string>
+    <string id="st_zonecash_50000_short">
+        <text>RU50000</text>
+    </string>
+    <string id="st_zonecash_50000_descr">
+        <text>Physical cash worth exactly 50,000 RU. Store in a stash or recover to return the cash to your wallet.</text>
+    </string>
+    <string id="st_zonecash_100000_name">
+        <text>Large cash bundle (100,000 RU)</text>
+    </string>
+    <string id="st_zonecash_100000_short">
+        <text>RU100000</text>
+    </string>
+    <string id="st_zonecash_100000_descr">
+        <text>Physical cash worth exactly 100,000 RU. Store in a stash or recover to return the cash to your wallet.</text>
+    </string>
+    <string id="st_zonecash_500000_name">
+        <text>Cash package (500,000 RU)</text>
+    </string>
+    <string id="st_zonecash_500000_short">
+        <text>RU500000</text>
+    </string>
+    <string id="st_zonecash_500000_descr">
+        <text>Physical cash worth exactly 500,000 RU. Store in a stash or recover to return the cash to your wallet.</text>
+    </string>
+    <string id="st_zonecash_1000000_name">
+        <text>Cash briefcase (1,000,000 RU)</text>
+    </string>
+    <string id="st_zonecash_1000000_short">
+        <text>RU1000000</text>
+    </string>
+    <string id="st_zonecash_1000000_descr">
+        <text>Physical cash worth exactly 1,000,000 RU. Store in a stash or recover to return the cash to your wallet.</text>
+    </string>
+</string_table>

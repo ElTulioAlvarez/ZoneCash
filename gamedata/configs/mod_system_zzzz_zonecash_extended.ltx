@@ -1,0 +1,70 @@
+; Zone//Cash 0.1.0 unified release candidate - PRIMATE ENGINEERING DIVISION
+![cash]
+use1_functor = item_money.menu_money_100
+use1_action_functor = item_money.use_money_100
+use2_functor = item_money.menu_money_500
+use2_action_functor = item_money.use_money_500
+use3_functor = item_money.menu_money_1000
+use3_action_functor = item_money.use_money_1000
+use4_functor = item_money.menu_money_5000
+use4_action_functor = item_money.use_money_5000
+use5_functor = zonecash_extended.menu_10000
+use5_action_functor = zonecash_extended.withdraw_10000
+use6_functor = zonecash_extended.menu_50000
+use6_action_functor = zonecash_extended.withdraw_50000
+use7_functor = zonecash_extended.menu_100000
+use7_action_functor = zonecash_extended.withdraw_100000
+use8_functor = zonecash_extended.menu_500000
+use8_action_functor = zonecash_extended.withdraw_500000
+use9_functor = zonecash_extended.menu_1000000
+use9_action_functor = zonecash_extended.withdraw_1000000
+
+[zonecash_money_10000]:money_5000
+$spawn = "zonecash_money_10000"
+inv_name = st_zonecash_10000_name
+inv_name_short = st_zonecash_10000_short
+description = st_zonecash_10000_descr
+money_amount = 10000
+cost = 10000
+inv_weight = 0.002
+can_trade = false
+
+[zonecash_money_50000]:money_5000
+$spawn = "zonecash_money_50000"
+inv_name = st_zonecash_50000_name
+inv_name_short = st_zonecash_50000_short
+description = st_zonecash_50000_descr
+money_amount = 50000
+cost = 50000
+inv_weight = 0.01
+can_trade = false
+
+[zonecash_money_100000]:money_5000
+$spawn = "zonecash_money_100000"
+inv_name = st_zonecash_100000_name
+inv_name_short = st_zonecash_100000_short
+description = st_zonecash_100000_descr
+money_amount = 100000
+cost = 100000
+inv_weight = 0.02
+can_trade = false
+
+[zonecash_money_500000]:money_5000
+$spawn = "zonecash_money_500000"
+inv_name = st_zonecash_500000_name
+inv_name_short = st_zonecash_500000_short
+description = st_zonecash_500000_descr
+money_amount = 500000
+cost = 500000
+inv_weight = 0.1
+can_trade = false
+
+[zonecash_money_1000000]:money_5000
+$spawn = "zonecash_money_1000000"
+inv_name = st_zonecash_1000000_name
+inv_name_short = st_zonecash_1000000_short
+description = st_zonecash_1000000_descr
+money_amount = 1000000
+cost = 1000000
+inv_weight = 0.2
+can_trade = false
