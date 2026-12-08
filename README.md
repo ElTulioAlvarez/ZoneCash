@@ -71,6 +71,16 @@ Recover **all** custom cash objects, including those in remote stashes or on the
 
 Please report your engine, game/modpack version, reproduction steps and relevant log excerpts through [GitHub Issues](https://github.com/ElTulioAlvarez/ZoneCash/issues). Constructive feedback is welcome. Keep discussions respectful regardless of which modpack you play.
 
+## Support the project
+
+Zone//Cash is free to download and use. If you enjoy the addon and would like to support my work, you can make an optional donation via PayPal. Every contribution is appreciated, but donations are never required.
+
+**[Donate via PayPal](https://www.paypal.com/donate/?hosted_button_id=6W4QGBMWBASKU)**
+
+<a href="https://www.paypal.com/donate/?hosted_button_id=6W4QGBMWBASKU"><img src="docs/paypal-donate-qr.png" alt="Scan to donate via PayPal" width="220"></a>
+
+Thank you for every download, comment, bug report and contribution. Much love and a big thank you from Mexico!
+
 ## Credits
 
 The Anomaly team for the original money system; MerelyMezz and TheMrDemonized for DLTX and the modified engine features. Zone//Cash uses existing game assets and does not redistribute them or engine binaries.
